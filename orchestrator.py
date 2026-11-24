@@ -432,6 +432,10 @@ def scrape() -> list[Job]:
 import os, smtplib
 from email.mime.text import MIMEText
 
+# "or" rather than a get() default: GitHub Actions passes an unset secret as an empty string.
+SMTP_HOST = os.environ.get("SMTP_HOST") or "smtp.gmail.com"
+SMTP_PORT = os.environ.get("SMTP_PORT") or "587"
+
 def email_digest(new_jobs: list[Job]) -> None:
     to = os.environ.get("DIGEST_TO")
     user = os.environ.get("SMTP_USER")
@@ -455,9 +459,7 @@ def email_digest(new_jobs: list[Job]) -> None:
     msg = MIMEText(body, "html")
     msg["Subject"] = f"{len(new_jobs)} new remote product designer roles ({dt.date.today()})"
     msg["From"], msg["To"] = user, to
-    host = os.environ.get("SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("SMTP_PORT", 587))
-    with smtplib.SMTP(host, port) as s:
+    with smtplib.SMTP(SMTP_HOST, int(SMTP_PORT), timeout=30) as s:
         s.starttls(); s.login(user, pw); s.send_message(msg)
     print(f"✉ emailed {len(new_jobs)} new roles to {to}")
 
@@ -492,8 +494,16 @@ if __name__ == "__main__":
     except Exception:
         prev = set()
     jobs = scrape()
+    warn = "::warning::" if os.environ.get("GITHUB_ACTIONS") else "⚠ "  # ::warning:: shows on the Actions run page
+    if not jobs:  # every source failed or came back empty: keep the last good list
+        print(f"{warn}no jobs from any source, so jobs.json and the dashboard were left as they were.")
+        raise SystemExit(0)
     new_jobs = [j for j in jobs if j.url not in prev]
     json.dump([asdict(j) for j in jobs], open("jobs.json", "w"), indent=1)
     build_dashboard(jobs)
-    email_digest(new_jobs)
+    try:
+        email_digest(new_jobs)
+    except Exception as e:  # the data is already saved; failing here would skip the Action's commit step
+        print(f"{warn}email digest of {len(new_jobs)} new roles not sent via {SMTP_HOST}:{SMTP_PORT} ({type(e).__name__}: {e}). "
+              "Check SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS and DIGEST_TO. jobs.json and the dashboard were still updated.")
     print(f"\nTotal: {len(jobs)} jobs ({len(new_jobs)} new) -> jobs.json")
