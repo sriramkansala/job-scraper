@@ -1,5 +1,25 @@
 [
  {
+  "source": "ATS/workday",
+  "title": "Staff UX Interaction Designer",
+  "company": "Gevernova (Only Confidential Executive Recruiting)",
+  "location": "Bengaluru | Hyderabad TS IN 26",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bengaluru/Staff-UX-Interaction-Designer_R5055911-1"
+ },
+ {
+  "source": "ATS/workday",
+  "title": "Lead UI/UX Designer",
+  "company": "Ecolab",
+  "location": "IND - Karnataka - Bangalore - EDC",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/IND---Karnataka---Bangalore---EDC/Lead-UI-UX-Designer_R00306171"
+ },
+ {
   "source": "ATS/successfactors",
   "title": "UI/UX Designer/Trainer",
   "company": "Global Industrial",
@@ -8,16 +28,6 @@
   "level": "Mid",
   "date": "",
   "url": "https://careers.globalindustrial.com/job/Mumbai-UIUX-DesignerTrainer-MH-400093/1439899100/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "UX Specialist - UX Job",
-  "company": "Yash Technologies Private Limited",
-  "location": "Pune, IN",
-  "region": "India",
-  "level": "Mid",
-  "date": "",
-  "url": "https://careers.yash.com/job/Pune-UX-Specialist-UX-Job/1370233466/"
  },
  {
   "source": "ATS/successfactors",
@@ -31,6 +41,16 @@
  },
  {
   "source": "ATS/successfactors",
+  "title": "UX Specialist - UX Job",
+  "company": "Yash Technologies Private Limited",
+  "location": "Pune, IN",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://careers.yash.com/job/Pune-UX-Specialist-UX-Job/1370233466/"
+ },
+ {
+  "source": "ATS/successfactors",
   "title": "UX DESIGNER & RESEARCHER",
   "company": "TE Connectivity",
   "location": "Bangalore, KA, IN, 560076",
@@ -38,6 +58,36 @@
   "level": "Mid",
   "date": "",
   "url": "https://careers.te.com/job/Bangalore-UX-DESIGNER-&-RESEARCHER-KA-560076/1455871800/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "Product/User Experience Designer",
+  "company": "Corning",
+  "location": "Pune, MH, IN, 410501",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://corningjobs.corning.com/job/Pune-ProductUser-Experience-Designer-MH-410501/1420147200/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "PRODUCT DESIGNER L2",
+  "company": "Wipro Limited",
+  "location": "Pune, IND-27, IN, 411005",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://careers.wipro.com/job/Pune-PRODUCT-DESIGNER-L2-IND-411005/1374389155/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "PRODUCT DESIGNER L2",
+  "company": "Wipro Limited",
+  "location": "Bengaluru, IND-29, IN, 560035",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://careers.wipro.com/job/Bengaluru-PRODUCT-DESIGNER-L2-IND-560035/1379245355/"
  },
  {
   "source": "ATS/successfactors",
@@ -61,13 +111,13 @@
  },
  {
   "source": "ATS/successfactors",
-  "title": "SAP UI5/Fiori/UX Senior Technical Specialist",
+  "title": "UI/UX Senior Design Lead",
   "company": "HCL Technologies Limited",
   "location": "IN",
   "region": "India",
-  "level": "Senior",
+  "level": "Lead+",
   "date": "",
-  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Specialist/1372539155/"
+  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1374290355/"
  },
  {
   "source": "ATS/successfactors",
@@ -77,7 +127,17 @@
   "region": "India",
   "level": "Lead+",
   "date": "",
-  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1357752155/"
+  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1375950555/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "SAP UI5/Fiori/UX Senior Technical Lead",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Lead/1375932755/"
  },
  {
   "source": "ATS/successfactors",
@@ -97,17 +157,7 @@
   "region": "India",
   "level": "Lead+",
   "date": "",
-  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1357670355/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "SAP UI5/Fiori/UX Senior Technical Lead",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Lead/1371905655/"
+  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1357752155/"
  },
  {
   "source": "ATS/successfactors",
@@ -117,7 +167,7 @@
   "region": "India",
   "level": "Lead+",
   "date": "",
-  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1374290355/"
+  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1375457955/"
  },
  {
   "source": "ATS/successfactors",
@@ -128,86 +178,6 @@
   "level": "Lead+",
   "date": "",
   "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Lead/1375467455/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "SAP UI5/Fiori/UX Senior Technical Lead",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Lead/1375932755/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "UI/UX Senior Design Lead",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1372261955/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "SAP UI5/Fiori/UX Technical Specialist",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Mid",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Technical-Specialist/1373624155/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "Senior Designer - Product Design, DFMA",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Senior",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/Senior-Designer-Product-Design%2C-DFMA/1372583455/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "UI/UX Senior Design Lead",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1373625555/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "SAP UI5/Fiori/UX Technical Specialist",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Mid",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Technical-Specialist/1373629855/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "Design Lead - Product Design, DFMA",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1372583355/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "Design Lead - Product Design, DFMA",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1375950555/"
  },
  {
   "source": "ATS/successfactors",
@@ -231,43 +201,13 @@
  },
  {
   "source": "ATS/successfactors",
-  "title": "Senior Designer - Product Design, DFMA",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Senior",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/Senior-Designer-Product-Design%2C-DFMA/1356729255/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "UI/UX Senior Design Lead",
+  "title": "Senior Technical Lead - Web UI (HTML, JavaScript, React.js)",
   "company": "HCL Technologies Limited",
   "location": "IN",
   "region": "India",
   "level": "Lead+",
   "date": "",
-  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1366502955/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "Senior Test Lead - Software Testing, Appium, Microsoft UI Automation",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/Senior-Test-Lead-Software-Testing%2C-Appium%2C-Microsoft-UI-Automation/1356859155/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "UI/UX Senior Design Lead",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1375457955/"
+  "url": "https://careers.hcltech.com/job/Senior-Technical-Lead-Web-UI-%28HTML%2C-JavaScript%2C-React_js%29/1378980355/"
  },
  {
   "source": "ATS/successfactors",
@@ -278,16 +218,6 @@
   "level": "Senior",
   "date": "",
   "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Specialist/1378223055/"
- },
- {
-  "source": "ATS/successfactors",
-  "title": "Senior Technical Lead - Web UI (HTML, JavaScript, React.js)",
-  "company": "HCL Technologies Limited",
-  "location": "IN",
-  "region": "India",
-  "level": "Lead+",
-  "date": "",
-  "url": "https://careers.hcltech.com/job/Senior-Technical-Lead-Web-UI-%28HTML%2C-JavaScript%2C-React_js%29/1378980355/"
  },
  {
   "source": "ATS/successfactors",
@@ -331,33 +261,113 @@
  },
  {
   "source": "ATS/successfactors",
-  "title": "Product/User Experience Designer",
-  "company": "Corning",
-  "location": "Pune, MH, IN, 410501",
+  "title": "UI/UX Senior Design Lead",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
   "region": "India",
-  "level": "Mid",
+  "level": "Lead+",
   "date": "",
-  "url": "https://corningjobs.corning.com/job/Pune-ProductUser-Experience-Designer-MH-410501/1420147200/"
+  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1366502955/"
  },
  {
   "source": "ATS/successfactors",
-  "title": "PRODUCT DESIGNER L2",
-  "company": "Wipro Limited",
-  "location": "Pune, IND-27, IN, 411005",
+  "title": "Senior Designer - Product Design, DFMA",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
   "region": "India",
-  "level": "Mid",
+  "level": "Senior",
   "date": "",
-  "url": "https://careers.wipro.com/job/Pune-PRODUCT-DESIGNER-L2-IND-411005/1374389155/"
+  "url": "https://careers.hcltech.com/job/Senior-Designer-Product-Design%2C-DFMA/1356729255/"
  },
  {
   "source": "ATS/successfactors",
-  "title": "PRODUCT DESIGNER L2",
-  "company": "Wipro Limited",
-  "location": "Bengaluru, IND-29, IN, 560035",
+  "title": "Design Lead - Product Design, DFMA",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1372583355/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "Senior Designer - Product Design, DFMA",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Senior",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/Senior-Designer-Product-Design%2C-DFMA/1372583455/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "SAP UI5/Fiori/UX Senior Technical Lead",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Lead/1371905655/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "UI/UX Senior Design Lead",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1372261955/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "SAP UI5/Fiori/UX Senior Technical Specialist",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Senior",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Senior-Technical-Specialist/1372539155/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "SAP UI5/Fiori/UX Technical Specialist",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
   "region": "India",
   "level": "Mid",
   "date": "",
-  "url": "https://careers.wipro.com/job/Bengaluru-PRODUCT-DESIGNER-L2-IND-560035/1379245355/"
+  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Technical-Specialist/1373624155/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "SAP UI5/Fiori/UX Technical Specialist",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/SAP-UI5FioriUX-Technical-Specialist/1373629855/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "UI/UX Senior Design Lead",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/UIUX-Senior-Design-Lead/1373625555/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "Design Lead - Product Design, DFMA",
+  "company": "HCL Technologies Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Lead+",
+  "date": "",
+  "url": "https://careers.hcltech.com/job/Design-Lead-Product-Design%2C-DFMA/1357670355/"
  },
  {
   "source": "ATS/successfactors",
@@ -411,6 +421,16 @@
  },
  {
   "source": "ATS/successfactors",
+  "title": "Customer -Studio plus - UX Designer-Senior",
+  "company": "EY Global Services",
+  "location": "Bengaluru, KA, IN, 560016",
+  "region": "India",
+  "level": "Senior",
+  "date": "",
+  "url": "https://careers.ey.com/ey/job/Bengaluru-Customer-Studio-plus-UX-Designer-Senior-KA-560016/1463715833/"
+ },
+ {
+  "source": "ATS/successfactors",
   "title": "Enabling Areas - DEC - Senior Executive - UI/UX Designing - Bengaluru",
   "company": "Deloitte Shared Services India LLP",
   "location": "Bengaluru, IN",
@@ -421,6 +441,26 @@
  },
  {
   "source": "ATS/successfactors",
+  "title": "Analyst | UI / UX | Bengaluru | Marketing & Commerce",
+  "company": "Deloitte Shared Services India LLP",
+  "location": "Bengaluru, IN",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-UI-UX-Bengaluru-Marketing-&-Commerce/62132644/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "Analyst | UI/Visual Design | Bengaluru | Marketing & Commerce",
+  "company": "Deloitte Shared Services India LLP",
+  "location": "Bengaluru, IN",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-UIVisual-Design-Bengaluru-Marketing-&-Commerce/62132544/"
+ },
+ {
+  "source": "ATS/successfactors",
   "title": "Global Digital Marketing Specialist, UX & Web Content Experience Driver",
   "company": "Grundfos Management A/S",
   "location": "Chennai, TN, IN, 600097",
@@ -428,6 +468,16 @@
   "level": "Mid",
   "date": "",
   "url": "https://jobs.grundfos.com/job/Chennai-Global-Digital-Marketing-Specialist%2C-UX-&-Web-Content-Experience-Driver-TN-600097/1456671533/"
+ },
+ {
+  "source": "ATS/successfactors",
+  "title": "Product Designer",
+  "company": "Narayana Hrudayalaya Limited",
+  "location": "IN",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://jobs.narayanahealth.org/NH-India/job/Product-Designer/61881544/"
  },
  {
   "source": "ATS/successfactors",
@@ -448,6 +498,16 @@
   "level": "Senior",
   "date": "",
   "url": "https://www.google.com/about/careers/applications/jobs/results/133109869426156230-senior-ux-designer-google-pay-india"
+ },
+ {
+  "source": "ATS/google",
+  "title": "UX Designer, Tools Automation and Infrastructure",
+  "company": "Google",
+  "location": "Hyderabad, Telangana, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/92215122495185606-ux-designer-tools-automation-and-infrastructure"
  },
  {
   "source": "ATS/google",
@@ -478,16 +538,6 @@
   "level": "Senior",
   "date": "",
   "url": "https://www.ycombinator.com/companies/asha-health/jobs/Krhy1uV-senior-ux-designer-ai"
- },
- {
-  "source": "ATS/ycombinator",
-  "title": "UX Writer",
-  "company": "Emergent",
-  "location": "Bangalore",
-  "region": "India",
-  "level": "Mid",
-  "date": "",
-  "url": "https://www.ycombinator.com/companies/emergent/jobs/IxTwWia-ux-writer"
  },
  {
   "source": "ATS/ycombinator",
@@ -558,16 +608,6 @@
   "level": "Lead+",
   "date": "",
   "url": "https://www.ycombinator.com/companies/vahan/jobs/n9teVwz-lead-product-designer"
- },
- {
-  "source": "JobSpy/indeed",
-  "title": "UI Designer \u2013 0\u20131 Years Experience",
-  "company": "Enterprise Bot",
-  "location": "KA, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-10-25",
-  "url": "https://in.indeed.com/viewjob?jk=605c57d5906b8892"
  },
  {
   "source": "JobSpy/indeed",
@@ -960,36 +1000,6 @@
   "url": "https://jobs.ecolab.com/global/en/job/R00306171"
  },
  {
-  "source": "ATS/workday",
-  "title": "Staff UX Interaction Designer",
-  "company": "Gevernova (Only Confidential Executive Recruiting)",
-  "location": "Bengaluru | Hyderabad TS IN 26",
-  "region": "India",
-  "level": "Lead+",
-  "date": "2026-11-07",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bengaluru/Staff-UX-Interaction-Designer_R5055911-1"
- },
- {
-  "source": "ATS/workday",
-  "title": "Lead UI/UX Designer",
-  "company": "Ecolab",
-  "location": "IND - Karnataka - Bangalore - EDC",
-  "region": "India",
-  "level": "Lead+",
-  "date": "2026-11-07",
-  "url": "https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/IND---Karnataka---Bangalore---EDC/Lead-UI-UX-Designer_R00306171"
- },
- {
-  "source": "JobSpy/indeed",
-  "title": "Senior Product Designer",
-  "company": "Talent Aquisition Consultant",
-  "location": "KA, India",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-11-08",
-  "url": "https://in.indeed.com/viewjob?jk=fea7db85ffbebc4d"
- },
- {
   "source": "JobSpy/indeed",
   "title": "Lead Product Designer",
   "company": "Uniqode",
@@ -1051,16 +1061,6 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "UI/UX Designer",
-  "company": "RILIX ARTE GUERRA LLP",
-  "location": "KA, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-11-12",
-  "url": "https://in.indeed.com/viewjob?jk=6864da1e4ff80b01"
- },
- {
-  "source": "JobSpy/indeed",
   "title": "Senior UI/UX Designer \u2013 Medical Imaging Platform",
   "company": "saigroup",
   "location": "KA, India",
@@ -1100,16 +1100,6 @@
   "url": "https://lydesign.keka.com/careers/jobdetails/169970"
  },
  {
-  "source": "ATS/smartrecruiters",
-  "title": "Staff UX Researcher, Tx Workflow",
-  "company": "ServiceNow",
-  "location": "Bangalore, in",
-  "region": "India",
-  "level": "Lead+",
-  "date": "2026-11-12",
-  "url": "https://jobs.smartrecruiters.com/servicenow/744000161251900"
- },
- {
   "source": "ATS/eightfold",
   "title": "Senior UI/UX Product Designer",
   "company": "Micron Technology",
@@ -1131,26 +1121,6 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "UI/UX Designer",
-  "company": "Brewkspace Pvt Ltd",
-  "location": "KA, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-11-13",
-  "url": "https://in.indeed.com/viewjob?jk=70382263da1ea8f7"
- },
- {
-  "source": "JobSpy/indeed",
-  "title": "Lead Product Designer",
-  "company": "Careers at Tide",
-  "location": "KA, India",
-  "region": "India",
-  "level": "Lead+",
-  "date": "2026-11-13",
-  "url": "https://in.indeed.com/viewjob?jk=d9ea702867ba71c5"
- },
- {
-  "source": "JobSpy/indeed",
   "title": "Design Manager | B2C Product Design",
   "company": "Talent Aquisition Consultant",
   "location": "KA, India",
@@ -1161,13 +1131,13 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "UI/UX Designer",
-  "company": "Brewkspace Pvt Ltd",
+  "title": "Lead Product Designer",
+  "company": "Careers at Tide",
   "location": "KA, India",
   "region": "India",
-  "level": "Mid",
+  "level": "Lead+",
   "date": "2026-11-13",
-  "url": "https://in.indeed.com/viewjob?jk=1a84a4d74e297d31"
+  "url": "https://in.indeed.com/viewjob?jk=d9ea702867ba71c5"
  },
  {
   "source": "JobSpy/indeed",
@@ -1188,16 +1158,6 @@
   "level": "Mid",
   "date": "2026-11-13",
   "url": "https://in.indeed.com/viewjob?jk=0e9180136276917e"
- },
- {
-  "source": "ATS/keka",
-  "title": "UI/UX Designer",
-  "company": "ARTHA ENERGY PROJECTS PRIVATE LIMITED",
-  "location": "Mumbai, MH, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-11-13",
-  "url": "https://arthanergy.keka.com/careers/jobdetails/170096"
  },
  {
   "source": "ATS/keka",
@@ -1268,16 +1228,6 @@
   "level": "Mid",
   "date": "2026-11-13",
   "url": "https://jobs.ashbyhq.com/breakmark/29c5bcda-b289-49ca-8cbb-37b45f654fcb"
- },
- {
-  "source": "ATS/ashby",
-  "title": "QA Automation Lead (API+UI) - India",
-  "company": "Juniper Square",
-  "location": "India",
-  "region": "India",
-  "level": "Lead+",
-  "date": "2026-11-13",
-  "url": "https://jobs.ashbyhq.com/junipersquare/77ca840e-d86e-40f6-8fad-8c0cba12d70f"
  },
  {
   "source": "ATS/phenom",
@@ -1411,6 +1361,16 @@
  },
  {
   "source": "JobSpy/indeed",
+  "title": "UI/UX Designer Intern",
+  "company": "Supercode",
+  "location": "KA, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-11-17",
+  "url": "https://in.indeed.com/viewjob?jk=310bda26696c2a72"
+ },
+ {
+  "source": "JobSpy/indeed",
   "title": "Sr UX Designer (LY - CR11)",
   "company": "Lemon Yellow",
   "location": "KA, India",
@@ -1468,16 +1428,6 @@
   "level": "Mid",
   "date": "2026-11-17",
   "url": "https://fa-ewfi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2092"
- },
- {
-  "source": "ATS/smartrecruiters",
-  "title": "Senior Staff UX Researcher",
-  "company": "ServiceNow",
-  "location": "Hyderabad, Telangana, in",
-  "region": "India",
-  "level": "Lead+",
-  "date": "2026-11-17",
-  "url": "https://jobs.smartrecruiters.com/servicenow/744000162002110"
  },
  {
   "source": "ATS/workable",
@@ -1951,16 +1901,6 @@
  },
  {
   "source": "ATS/workday",
-  "title": "Senior Automation Consultant (Jira + UI Path OR Powerplatforms)",
-  "company": "Dentsuaegis",
-  "location": "IND-DGS Office-Thane-Ashar IT Park",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-11-30",
-  "url": "https://dentsuaegis.wd3.myworkdayjobs.com/dan_global/job/IND-DGS-Office-Thane-Ashar-IT-Park/Senior-Automation-Consultant--Jira---UI-Path-OR-Powerplatforms-_R1138058-1"
- },
- {
-  "source": "ATS/workday",
   "title": "UI/ UX Expert - Performance Analytics & Reporting",
   "company": "Novartis",
   "location": "Hyderabad (Office)",
@@ -1998,36 +1938,6 @@
   "level": "Senior",
   "date": "2026-11-30",
   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405050"
- },
- {
-  "source": "ATS/ashby",
-  "title": "UI Designer - AI Neobank App",
-  "company": "Bjak",
-  "location": "India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-11-30",
-  "url": "https://jobs.ashbyhq.com/bjakcareer/fa035076-9a56-47e1-bb03-c3d2f5a0c149"
- },
- {
-  "source": "ATS/ashby",
-  "title": "Mobile UI Designer",
-  "company": "Bjak",
-  "location": "India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-11-30",
-  "url": "https://jobs.ashbyhq.com/bjakcareer/6ebcbe9d-bd48-4609-a832-a20a17f315c4"
- },
- {
-  "source": "ATS/ashby",
-  "title": "Product Designer (UI/UX)",
-  "company": "Bjak",
-  "location": "India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-11-30",
-  "url": "https://jobs.ashbyhq.com/bjakcareer/5fec0d01-c1bf-47b3-880d-640d0fbbf216"
  },
  {
   "source": "ATS/phenom",
@@ -2151,13 +2061,13 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "UI/UX Designer Intern",
-  "company": "Supercode",
+  "title": "UX Designer",
+  "company": "Position\u00b2",
   "location": "KA, India",
   "region": "India",
   "level": "Mid",
   "date": "2026-12-02",
-  "url": "https://in.indeed.com/viewjob?jk=7f3ce188f059655e"
+  "url": "https://in.indeed.com/viewjob?jk=c72c251f32fb1f35"
  },
  {
   "source": "JobSpy/indeed",
@@ -2171,13 +2081,13 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "UX Designer",
-  "company": "Position\u00b2",
+  "title": "UI/UX Designer Intern",
+  "company": "Supercode",
   "location": "KA, India",
   "region": "India",
   "level": "Mid",
   "date": "2026-12-02",
-  "url": "https://in.indeed.com/viewjob?jk=c72c251f32fb1f35"
+  "url": "https://in.indeed.com/viewjob?jk=7f3ce188f059655e"
  },
  {
   "source": "ATS/keka",
@@ -2261,16 +2171,6 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "Senior Product Designer, Design System Experience",
-  "company": "Teradata",
-  "location": "KA, India",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-12-03",
-  "url": "https://in.indeed.com/viewjob?jk=8fd05e5f3f5503ff"
- },
- {
-  "source": "JobSpy/indeed",
   "title": "UX Designer",
   "company": "Target",
   "location": "KA, India",
@@ -2281,13 +2181,23 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "UX Designer, Cross Border Seller Experience",
-  "company": "Amazon.com",
+  "title": "Senior Product Designer, Design System Experience",
+  "company": "Teradata",
   "location": "KA, India",
   "region": "India",
-  "level": "Mid",
+  "level": "Senior",
   "date": "2026-12-03",
-  "url": "https://in.indeed.com/viewjob?jk=4f8719a849ffd936"
+  "url": "https://in.indeed.com/viewjob?jk=8fd05e5f3f5503ff"
+ },
+ {
+  "source": "JobSpy/indeed",
+  "title": "Senior Product Design",
+  "company": "Epsilon",
+  "location": "KA, India",
+  "region": "India",
+  "level": "Senior",
+  "date": "2026-12-03",
+  "url": "https://in.indeed.com/viewjob?jk=811898293ac77592"
  },
  {
   "source": "JobSpy/indeed",
@@ -2301,6 +2211,16 @@
  },
  {
   "source": "JobSpy/indeed",
+  "title": "UX Designer, Cross Border Seller Experience",
+  "company": "Amazon.com",
+  "location": "KA, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-03",
+  "url": "https://in.indeed.com/viewjob?jk=4f8719a849ffd936"
+ },
+ {
+  "source": "JobSpy/indeed",
   "title": "Junior UX Designer & Researcher",
   "company": "Excelgens Consulting Sverige AB",
   "location": "KA, India",
@@ -2308,16 +2228,6 @@
   "level": "Junior",
   "date": "2026-12-03",
   "url": "https://in.indeed.com/viewjob?jk=1d1fe54aa287274b"
- },
- {
-  "source": "JobSpy/indeed",
-  "title": "Senior Product Design",
-  "company": "Epsilon",
-  "location": "KA, India",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-12-03",
-  "url": "https://in.indeed.com/viewjob?jk=811898293ac77592"
  },
  {
   "source": "JobSpy/indeed",
@@ -2388,16 +2298,6 @@
   "level": "Mid",
   "date": "2026-12-03",
   "url": "https://jobs.lever.co/termgrid/9ebc9b6d-d0c2-4821-ae7d-aa34e55831ad"
- },
- {
-  "source": "ATS/ashby",
-  "title": "AI Phone - Product Designer",
-  "company": "Act",
-  "location": "India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-12-03",
-  "url": "https://jobs.ashbyhq.com/actcareers/f30d94ed-78f7-4778-a3fd-68159b33aac8"
  },
  {
   "source": "JobSpy/indeed",
@@ -2510,6 +2410,16 @@
   "url": "https://in.indeed.com/viewjob?jk=fa9048803e73ba4c"
  },
  {
+  "source": "JobSpy/indeed",
+  "title": "Principal Specialist - SAP Fiori UX Designer",
+  "company": "RTX",
+  "location": "KA, India",
+  "region": "India",
+  "level": "Lead+",
+  "date": "2026-12-05",
+  "url": "https://in.indeed.com/viewjob?jk=92e9b69b59f89c61"
+ },
+ {
   "source": "ATS/workday",
   "title": "Sr Manager, Product Design",
   "company": "US Kraft Heinz",
@@ -2541,13 +2451,23 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "ServiceNow UI and UX Designer",
-  "company": "Datamatics Global Services Ltd",
+  "title": "PRODUCT DESIGNER L2",
+  "company": "Wipro",
+  "location": "KA, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-06",
+  "url": "https://in.indeed.com/viewjob?jk=a5774dd01feb3b80"
+ },
+ {
+  "source": "JobSpy/indeed",
+  "title": "UI/UX Design Intern",
+  "company": "V7 AI Solutions",
   "location": "KA, India",
   "region": "India",
   "level": "Mid",
   "date": "2026-12-07",
-  "url": "https://in.indeed.com/viewjob?jk=d5028e003301d791"
+  "url": "https://in.indeed.com/viewjob?jk=17dce7e8b25bc8d2"
  },
  {
   "source": "JobSpy/indeed",
@@ -2561,13 +2481,63 @@
  },
  {
   "source": "JobSpy/indeed",
-  "title": "UI/UX Design Intern",
-  "company": "V7 AI Solutions",
+  "title": "ServiceNow UI and UX Designer",
+  "company": "Datamatics Global Services Ltd",
   "location": "KA, India",
   "region": "India",
   "level": "Mid",
   "date": "2026-12-07",
-  "url": "https://in.indeed.com/viewjob?jk=17dce7e8b25bc8d2"
+  "url": "https://in.indeed.com/viewjob?jk=d5028e003301d791"
+ },
+ {
+  "source": "ATS/keka",
+  "title": "UI/UX Designer",
+  "company": "Neutrinos",
+  "location": "Bengaluru, KA, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://neutrinos.keka.com/careers/jobdetails/48308"
+ },
+ {
+  "source": "ATS/oracle",
+  "title": "Product Design Technician - Level II - OFFC",
+  "company": "Fa Espx Saasfaprod1",
+  "location": "Pune, Maharashtra, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2438457"
+ },
+ {
+  "source": "ATS/smartrecruiters",
+  "title": "UI/UX Designer",
+  "company": "Smiths Group",
+  "location": "Bengaluru, KA, in",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://jobs.smartrecruiters.com/smithsgroup2/744000165629634"
+ },
+ {
+  "source": "ATS/lever",
+  "title": "2D UI Motion Designer / Spine Animator",
+  "company": "Jobgether",
+  "location": "India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://jobs.lever.co/jobgether/407c6e4b-20d5-4f3f-9ba9-78022d94a35a"
+ },
+ {
+  "source": "ATS/lever",
+  "title": "Principal Specialist - SAP Fiori UX Designer",
+  "company": "Jobgether",
+  "location": "India",
+  "region": "India",
+  "level": "Lead+",
+  "date": "2026-12-07",
+  "url": "https://jobs.lever.co/jobgether/caebe862-7e7d-4a77-9a7d-166d61ff49e5"
  },
  {
   "source": "ATS/lever",
@@ -2580,6 +2550,46 @@
   "url": "https://jobs.lever.co/jobgether/bb99b29b-4d96-464b-88de-f4571328da8d"
  },
  {
+  "source": "ATS/ashby",
+  "title": "UI Designer - AI Neobank App",
+  "company": "Bjak",
+  "location": "India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://jobs.ashbyhq.com/bjakcareer/fa035076-9a56-47e1-bb03-c3d2f5a0c149"
+ },
+ {
+  "source": "ATS/ashby",
+  "title": "Mobile UI Designer",
+  "company": "Bjak",
+  "location": "India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://jobs.ashbyhq.com/bjakcareer/6ebcbe9d-bd48-4609-a832-a20a17f315c4"
+ },
+ {
+  "source": "ATS/ashby",
+  "title": "Product Designer (UI/UX)",
+  "company": "Bjak",
+  "location": "India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://jobs.ashbyhq.com/bjakcareer/5fec0d01-c1bf-47b3-880d-640d0fbbf216"
+ },
+ {
+  "source": "ATS/ashby",
+  "title": "AI Phone - Product Designer",
+  "company": "Act",
+  "location": "India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-07",
+  "url": "https://jobs.ashbyhq.com/actcareers/f30d94ed-78f7-4778-a3fd-68159b33aac8"
+ },
+ {
   "source": "HN Who is hiring",
   "title": "Accounting Executive, Sr. Accounting Executive, Asst. Manager (Accounting), Content Writer, Graphic Designer",
   "company": "Mercurius Advisory Services",
@@ -2590,96 +2600,6 @@
   "url": "https://news.ycombinator.com/item?id=50807236"
  },
  {
-  "source": "JobSpy/naukri",
-  "title": "UI/UX Designer",
-  "company": "Techservices Partners",
-  "location": "Bengaluru, Hyderabad, Delhi / NCR, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-ui-ux-designer-tspaus-com-hyderabad-delhi-ncr-bengaluru-8-to-13-years-081226953025"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "Senior Product designer",
-  "company": "Optimum Solutions",
-  "location": "Bengaluru, India",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-senior-product-designer-optimum-solutions-bengaluru-10-to-13-years-081226052469"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "Full-Time Product Designer",
-  "company": "NR GROUP",
-  "location": "Bengaluru, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-full-time-product-designer-nr-group-bengaluru-2-to-5-years-081226946255"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "Senior UI/UX Executive",
-  "company": "Caledon Technologies India",
-  "location": "Bengaluru, India",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-senior-ui-ux-executive-caledon-technologies-india-bengaluru-4-to-8-years-081226039761"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "Ui Ux Design Team Lead",
-  "company": "Holistic Learning",
-  "location": "Bengaluru(Wilson Garden), India",
-  "region": "India",
-  "level": "Lead+",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-ui-ux-design-team-lead-holistic-learning-bengaluru-1-to-2-years-081226029155"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "Senior SAP UX Consultant",
-  "company": "Net Connect",
-  "location": "Bengaluru, India",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-senior-sap-ux-consultant-net-connect-bengaluru-3-to-6-years-081226025732"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "Walk-in || Senior Ui/UX Designer",
-  "company": "Quantzig",
-  "location": "Bengaluru, India",
-  "region": "India",
-  "level": "Senior",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-senior-ui-ux-designer-quantzig-bengaluru-5-to-10-years-081226022035"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "UI/UX Designer",
-  "company": "Razorthink",
-  "location": "Bengaluru, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-ui-ux-designer-razorthink-bengaluru-4-to-9-years-081226911837"
- },
- {
-  "source": "JobSpy/naukri",
-  "title": "UX Designer",
-  "company": "Tekskills",
-  "location": "Bengaluru, Hyderabad, Chennai, India",
-  "region": "India",
-  "level": "Mid",
-  "date": "2026-12-08",
-  "url": "https://www.naukri.com/job-listings-ux-designer-tekskills-hyderabad-chennai-bengaluru-5-to-7-years-081226008837"
- },
- {
   "source": "JobSpy/indeed",
   "title": "UI/UX & Graphic Designer",
   "company": "NUMINACORE PRIVATE LIMITED",
@@ -2688,6 +2608,146 @@
   "level": "Mid",
   "date": "2026-12-08",
   "url": "https://in.indeed.com/viewjob?jk=d92c2e58678c7c46"
+ },
+ {
+  "source": "JobSpy/indeed",
+  "title": "Senior UI/UX Designer \u2013 HIMS / ERP Software",
+  "company": "Nexidat Technologies Private Limited",
+  "location": "KA, India",
+  "region": "India",
+  "level": "Senior",
+  "date": "2026-12-08",
+  "url": "https://in.indeed.com/viewjob?jk=76eac9d6d071a82c"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Ui Ux Design Intern",
+  "company": "ONE Oath Educational Research And Technologies Private",
+  "location": "Bengaluru(Koramangala), India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-ui-ux-design-intern-one-oath-educational-research-and-technologies-private-bengaluru-0-to-1-years-091226057747"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Product Designer",
+  "company": "Design Tokri",
+  "location": "Bengaluru, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-product-designer-design-tokri-bengaluru-0-to-4-years-091226045833"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Plastic Injection Product Designer",
+  "company": "Mancraft Consulting",
+  "location": "Bengaluru(Doddaballapur), India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-plastic-injection-product-designer-mancraft-consulting-bengaluru-2-to-3-years-091226020489"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Senior Hybrid Designer (UX + UI)",
+  "company": "Evoluteiq",
+  "location": "Bengaluru, India",
+  "region": "India",
+  "level": "Senior",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-senior-hybrid-designer-ux-ui-evoluteiq-solutions-private-limited-bengaluru-5-to-10-years-091226909655"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "UI Designer - Figma, Adobe XD, Sketch Design",
+  "company": "Suzva Software Technologies",
+  "location": "Bengaluru, Mumbai, Delhi / NCR,  Bengaluru , Mumbai,  Delhi / NCR, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-ui-designer-figma-adobe-xd-sketch-design-suzva-software-technology-mumbai-delhi-ncr-bengaluru-bengaluru-mumbai-delhi-ncr-8-to-13-years-091226904489"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "UI Designer - Figma, Adobe XD, Sketch",
+  "company": "Techservices Partners",
+  "location": "Bengaluru, Mumbai, Delhi / NCR,  Bengaluru , Mumbai,  Delhi / NCR, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-ui-designer-figma-adobe-xd-sketch-tspaus-com-mumbai-delhi-ncr-bengaluru-bengaluru-mumbai-delhi-ncr-8-to-13-years-091226904486"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Staff Product Designer",
+  "company": "Okta",
+  "location": "Bengaluru, India",
+  "region": "India",
+  "level": "Lead+",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-staff-product-designer-okta-identity-india-private-limited-bengaluru-8-to-13-years-111126929045"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Staff UX Interaction Designer",
+  "company": "GE VERNOVA",
+  "location": "Bengaluru, Hyderabad, India",
+  "region": "India",
+  "level": "Lead+",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-staff-ux-interaction-designer-ge-renewable-energy-technologies-private-limited-hyderabad-bengaluru-8-to-13-years-111126929201"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Staff UX Designer",
+  "company": "Okta",
+  "location": "Bengaluru, India",
+  "region": "India",
+  "level": "Lead+",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-staff-ux-designer-okta-identity-india-private-limited-bengaluru-8-to-13-years-111126929301"
+ },
+ {
+  "source": "JobSpy/naukri",
+  "title": "Product Design Consultant",
+  "company": "Deloitte US-India Offices",
+  "location": "Bengaluru, Hyderabad, Delhi / NCR, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://www.naukri.com/job-listings-product-design-consultant-deloitte-us-india-offices-hyderabad-bengaluru-delhi-ncr-1-to-5-years-060725004641"
+ },
+ {
+  "source": "JobSpy/indeed",
+  "title": "UI/UX Design Intern",
+  "company": "Assessli",
+  "location": "KA, India",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://in.indeed.com/viewjob?jk=7a21088bd3821fcc"
+ },
+ {
+  "source": "ATS/lever board",
+  "title": "Product Design Intern - Growth & Communication",
+  "company": "paytm",
+  "location": "Noida, Uttar Pradesh",
+  "region": "India",
+  "level": "Mid",
+  "date": "2026-12-09",
+  "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7"
+ },
+ {
+  "source": "ATS/ashby board",
+  "title": "Senior Product Designer, Messaging",
+  "company": "weave",
+  "location": "India",
+  "region": "India",
+  "level": "Senior",
+  "date": "2026-12-09",
+  "url": "https://jobs.ashbyhq.com/weave/050af172-4efa-4150-910b-0bcff217d10a"
  },
  {
   "source": "HN Who is hiring",
@@ -2731,16 +2791,6 @@
  },
  {
   "source": "RemoteOK",
-  "title": "Product Designer - Remote",
-  "company": "TermGrid",
-  "location": "US Only",
-  "region": "Region-locked",
-  "level": "Mid",
-  "date": "2026-12-04",
-  "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569"
- },
- {
-  "source": "RemoteOK",
   "title": "Sr. Product Designer",
   "company": "Tithely",
   "location": "US Only",
@@ -2761,22 +2811,52 @@
  },
  {
   "source": "Jobicy",
-  "title": "UX Designer - Infrastructure",
-  "company": "Canonical",
-  "location": "EMEA",
+  "title": "Principal UX Designer",
+  "company": "Scopely",
+  "location": "Canada,  USA",
   "region": "Region-locked",
-  "level": "Mid",
-  "date": "2026-12-08",
-  "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure"
+  "level": "Lead+",
+  "date": "2026-12-09",
+  "url": "https://jobicy.com/jobs/168235-principal-ux-designer-2"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Lead UI Designer",
+  "company": "Scopely",
+  "location": "Canada,  USA",
+  "region": "Region-locked",
+  "level": "Lead+",
+  "date": "2026-12-09",
+  "url": "https://jobicy.com/jobs/168226-lead-ui-designer"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Senior Product Designer",
+  "company": "Teleport",
+  "location": "USA",
+  "region": "Region-locked",
+  "level": "Senior",
+  "date": "2026-12-09",
+  "url": "https://jobicy.com/jobs/168159-senior-product-designer-23"
  },
  {
   "source": "Arbeitnow",
-  "title": "Founding UI/UX Artist, Unannounced Game",
-  "company": "Supercell",
-  "location": "London",
+  "title": "Head of UX (w/m/d) 80-100%",
+  "company": "bexio ag",
+  "location": "Rapperswil-Jona",
+  "region": "Region-locked",
+  "level": "Lead+",
+  "date": "2026-12-09",
+  "url": "https://www.arbeitnow.ch/jobs/companies/bexio-ag/head-of-ux-80-100-rapperswil-jona-34416"
+ },
+ {
+  "source": "Arbeitnow",
+  "title": "2D UI Motion Designer / Spine Animator",
+  "company": "Jobgether",
+  "location": "Switzerland",
   "region": "Region-locked",
   "level": "Mid",
-  "date": "2026-12-08",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-340209"
+  "date": "2026-12-09",
+  "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/2d-ui-motion-designer-spine-animator-switzerland-149334"
  }
 ]
